@@ -22,21 +22,13 @@ Welcome to the **3D Model Files** folder for **HatsuHand** users! Here, you will
   - **AdapterForUR5e.step** : An adapter for connecting to UR5e robot arm
 
 - ### **Sensor Mounted Finger Tips**
-  Finger tip fits for sensors that you can purchase from market
 
-  - **General fingerTip_MMS101_sensor.STEP** : A finger tip designed for fit a **6-axis force torque sensor MMS101** made by **MinebeaMitsumi**. [EN Site](https://product.minebeamitsumi.com/en/product/category/sensor/6-axis_force_torque/parts/MMS101.html) / [JP Site](https://pr.minebeamitsumi.com/6axisforce/?utm_source=productsite&utm_medium=banner&utm_campaign=gatharing_2308&_gl=1*x0zkf2*_gcl_au*MTI1MDg4Mzk0Mi4xNzQzMjE4NTAz*_ga*NzEwMjgwOTA5LjE3NDMyMTg1MDM.*_ga_9R3KCTGKRS*MTc0MzIxODUwMi4xLjAuMTc0MzIxODUwMi4wLjAuMA..)
+  - [**General fingerTip_MMS101_sensor.STEP**](General%20fingerTip_MMS101_sensor.STEP): A fingertip for the MinebeaMitsumi MMS101 six-axis force/torque sensor. [English product page](https://product.minebeamitsumi.com/en/product/category/sensor/6-axis_force_torque/parts/MMS101.html) / [Japanese product page](https://pr.minebeamitsumi.com/6axisforce/)
 
-## Mounting the MMS101
+    #### Mounting the MMS101
 
-Use the same screw specification for both joints: the printed fingertip to the MMS101, and the MMS101 to the HatsuHand finger-side mount.
+    Use **M1.6 × 0.35, 3.5 mm long** low-profile pan-head screws for both joints: fingertip to sensor and sensor to HatsuHand. Choose a head no more than **2.5 mm in diameter** and **0.5 mm high**, such as the [WILCO U-1635-01](https://wilco.jp/products/U/U--1.html) (2.3 mm diameter, 0.5 mm high).
 
-| Item | Specification |
-| --- | --- |
-| Thread | M1.6 × 0.35 mm |
-| Screw length (under the head) | 3.5 mm |
-| Head | Low-profile pan head, diameter ≤ 2.5 mm and height ≤ 0.5 mm |
-| Example | [WILCO U-1635-01](https://wilco.jp/products/U/U--1.html), with a 2.3 mm head diameter and 0.5 mm head height |
+    Use clearance holes in the printed resin. The screws thread into the sensor; the resin does not need threads or inserts.
 
-Use clearance holes in the printed resin parts. The screws thread into the MMS101, not into the resin; no tapping or threaded inserts are needed in the printed parts.
-
-The [MMS101 datasheet (mechanical drawings)](https://pr.minebeamitsumi.com/6axisforce/download/datasheet_en.pdf#page=34) specifies a maximum screw engagement of **1.8 mm**, measured from the sensor's mounting surface. In the sample assembly, a 3.5 mm screw through a 2.0 mm mounting section engages approximately 1.5 mm of thread. Measure the actual thickness from the screw head's seating surface to the sensor face on each printed part. Do not substitute a 4.0 mm screw for the 2.0 mm section: it would engage approximately 2.0 mm and exceed the limit.
+    A 3.5 mm screw through the sample's 2.0 mm mounting section engages about **1.5 mm** of thread. Check the actual thickness of your print and keep engagement within the [datasheet limit of 1.8 mm](https://pr.minebeamitsumi.com/6axisforce/download/datasheet_en.pdf#page=34), measured from the sensor's mounting surface. A 4.0 mm screw through a 2.0 mm section exceeds that limit.
