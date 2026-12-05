@@ -31,4 +31,4 @@ Welcome to the **3D Model Files** folder for **HatsuHand** users! Here, you will
 
     Use clearance holes in the printed resin. The screws thread into the sensor; the resin does not need threads or inserts.
 
-    A 3.5 mm screw through the sample's 2.0 mm mounting section engages about **1.5 mm** of thread. Check the actual thickness of your print and keep engagement within the [datasheet limit of 1.8 mm](https://pr.minebeamitsumi.com/6axisforce/download/datasheet_en.pdf#page=34), measured from the sensor's mounting surface. A 4.0 mm screw through a 2.0 mm section exceeds that limit.
+    A 3.5 mm screw through the sample's 2.0 mm mounting section protrudes about **1.5 mm** into the sensor. Check the actual protrusion with the screw seated in the mounting part. The [MinebeaMitsumi installation precautions](https://pr.minebeamitsumi.com/6axisforce/download/datasheet_en.pdf#page=38) specify a maximum insertion of **1.7 mm** from the sensor's mounting surface on either face. The nominal 1.8 mm tapped-hole depth is not the insertion limit; a longer screw can damage the internal FPC or IC. A 4.0 mm screw through a 2.0 mm section exceeds the limit.
